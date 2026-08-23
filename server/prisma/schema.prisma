@@ -1,0 +1,83 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id    Int    @id @default(autoincrement())
+  name  String
+  email String @unique
+  password String
+  isadmin Boolean @default(false)
+  createdAt DateTime @default(now())
+  carts Cart[]
+  orders   Order[]
+}
+
+model Product {
+  id    Int    @id @default(autoincrement())
+  name  String
+  subtitle String @default("")
+  description String @default("")
+  price Float
+  stock Int
+  category String
+  image    Image?
+  cartItems CartItem[]
+  orderItems OrderItem[]
+}
+
+model Cart {
+  id        Int       @id @default(autoincrement())
+  userId    Int @unique
+  user      User      @relation(fields: [userId], references: [id])
+  items     CartItem[]
+}
+
+model CartItem {
+  id        Int      @id @default(autoincrement())
+  cartId    Int
+  productId Int
+  quantity  Int
+  cart      Cart     @relation(fields: [cartId], references: [id], onDelete: Cascade)
+  product   Product  @relation(fields: [productId], references: [id])
+
+  @@unique([cartId, productId])
+}
+
+model Image {
+  id           Int      @id @default(autoincrement())
+  filename     String
+  originalname String
+  mimetype     String
+  size         Int
+  path         String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  productId    Int      @unique
+  product      Product  @relation(fields: [productId], references: [id])
+}
+
+model Order {
+  id        Int        @id @default(autoincrement())
+  userId    Int
+  user      User       @relation(fields: [userId], references: [id])
+  items     OrderItem[]
+  total     Float
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+}
+
+model OrderItem {
+  id        Int      @id @default(autoincrement())
+  orderId   Int
+  productId Int
+  quantity  Int
+  price     Float
+  order     Order     @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  product   Product   @relation(fields: [productId], references: [id])
+}

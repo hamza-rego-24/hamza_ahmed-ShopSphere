@@ -1,0 +1,155 @@
+PASS src/__tests__/OrdersList.test.jsx (6.479 s)
+  OrdersList Component
+    √ should render loading spinner when data is loading (105 ms)
+    √ should render "No Orders Found" when no orders (31 ms)
+    √ should render orders in a table when data is available (54 ms)
+    √ should render "No Orders Found" on API error (11 ms)
+    √ should render pagination info (20 ms)
+
+PASS src/__tests__/Navbar.test.jsx (6.682 s)
+  Navbar Component
+    √ should render the brand name Luggie (131 ms)
+    √ should render navigation buttons (179 ms)
+    √ should navigate to cart when cart button is clicked (78 ms)
+    √ should navigate to search when search button is clicked (40 ms)
+    √ should navigate to orders when orders button is clicked (45 ms)
+    √ should navigate to profile when profile button is clicked (41 ms)
+    √ should navigate to dashboard when brand is clicked (39 ms)
+
+PASS src/__tests__/SignUp.test.jsx (6.681 s)
+  SignUp Component
+    √ should render the sign up form (349 ms)
+    √ should have a link to login page (38 ms)
+    √ should show loading state when auth is loading (8 ms)
+    √ should render the brand name Luggie (26 ms)
+
+PASS src/__tests__/AdminDashboard.test.jsx (7.034 s)
+  AdminDashboard Component
+    √ should render the admin overview heading (206 ms)
+    √ should render stat cards with correct labels (70 ms)
+    √ should display stat values when queries succeed (66 ms)
+    √ should render the sidebar navigation (79 ms)
+    √ should render Sales Performance section (38 ms)
+    √ should render Inventory Status section (32 ms)
+    √ should render the welcome back message (31 ms)
+
+  console.log
+    1
+
+      at log (src/Cart.jsx:204:25)
+          at Array.map (<anonymous>)
+
+  console.log
+    2
+
+      at log (src/Cart.jsx:204:25)
+          at Array.map (<anonymous>)
+
+  console.log
+    1
+
+      at log (src/Cart.jsx:204:25)
+          at Array.map (<anonymous>)
+
+PASS src/__tests__/ProductsList.test.jsx (6.779 s)
+  ProductsList Component
+    √ should render loading spinner when data is loading (92 ms)
+    √ should render products when data is available (47 ms)
+    √ should show "No Products Found" when products array is empty (7 ms)
+    √ should render pagination when there are multiple pages (16 ms)
+    √ should call addToCart mutation when cart button is clicked (119 ms)
+    √ should show "No Products Found" on API error (same as empty) (8 ms)
+
+  console.log
+    electronics 1 1 false
+
+      at log (src/components/relatedProducts.jsx:24:13)
+
+  console.log
+    electronics 1 1 false
+
+      at log (src/components/relatedProducts.jsx:24:13)
+
+  console.log
+    electronics 1 1 false
+
+      at log (src/components/relatedProducts.jsx:24:13)
+
+  console.log
+    1
+
+      at log (src/Cart.jsx:204:25)
+          at Array.map (<anonymous>)
+
+PASS src/__tests__/Login.test.jsx (6.952 s)
+  Login Component
+    √ should render the login form (307 ms)
+    √ should have a link to sign up page (29 ms)
+    √ should call login function when form is submitted (382 ms)
+    √ should show loading state when auth is loading (4 ms)
+    √ should navigate to dashboard if user is already logged in (9 ms)
+    √ should render the brand name Luggie (6 ms)
+
+  console.log
+    electronics 1 1 false
+
+      at log (src/components/relatedProducts.jsx:24:13)
+
+  console.log
+    undefined
+
+      at log (src/components/cartCheckoutBtn.jsx:7:17)
+
+  console.log
+    1
+
+      at log (src/Cart.jsx:204:25)
+          at Array.map (<anonymous>)
+
+PASS src/__tests__/Cart.test.jsx (7.105 s)
+  Cart Component
+    √ should render loading spinner when cart data is loading (138 ms)
+    √ should render empty cart message when no items (36 ms)
+    √ should render cart items with prices (143 ms)
+    √ should call addQuantity mutation when + button is clicked (125 ms)
+    √ should call deleteItem mutation when remove button is clicked (93 ms)
+    √ should display order summary with correct totals (20 ms)
+
+  console.log
+    electronics 1 1 false
+
+      at log (src/components/relatedProducts.jsx:24:13)
+
+  console.log
+    electronics 1 1 false
+
+      at log (src/components/relatedProducts.jsx:24:13)
+
+  console.log
+    [
+      {
+        id: 2,
+        name: 'Bluetooth Speaker',
+        price: 39.99,
+        subtitle: 'Portable',
+        image: null
+      }
+    ]
+
+      at log (src/components/relatedProducts.jsx:64:13)
+
+PASS src/__tests__/ProductDetails.test.jsx (7.079 s)
+  ProductDetails Component
+    √ should render loading spinner when product is loading (61 ms)
+    √ should render product details when data is available (160 ms)
+    √ should show product category in the breadcrumb (28 ms)
+    √ should render "Add to Cart" and "Buy It Now" buttons (20 ms)
+    √ should call add to cart mutation when button is clicked (85 ms)
+    √ should render customer reviews section (82 ms)
+    √ should show "Complete the Look" section with related products (14 ms)
+
+Test Suites: 8 passed, 8 total
+Tests:       48 passed, 48 total
+Snapshots:   0 total
+Time:        12.596 s
+Ran all test suites.

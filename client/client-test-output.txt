@@ -1,0 +1,440 @@
+FAIL src/__tests__/ProductsList.test.jsx
+  ● Test suite failed to run
+
+    TypeError: _axios.default.create is not a function
+
+    [0m [90m 23 |[39m }
+     [90m 24 |[39m
+    [31m[1m>[22m[39m[90m 25 |[39m [36mconst[39m api [33m=[39m axios[33m.[39mcreate({
+     [90m    |[39m                   [31m[1m^[22m[39m
+     [90m 26 |[39m     baseURL [33m:[39m [32m'/api'[39m[33m,[39m
+     [90m 27 |[39m     headers [33m:[39m {
+     [90m 28 |[39m         [32m"Content-Type"[39m [33m:[39m [32m"application/json"[39m[33m,[39m[0m
+
+      at Object.create (src/Axios.jsx:25:19)
+      at Object.require (src/Auth.jsx:2:1)
+      at Object.require (src/test/test-utils.jsx:4:1)
+      at Object.require (src/__tests__/ProductsList.test.jsx:2:1)
+
+PASS src/__tests__/OrdersList.test.jsx (10.85 s)
+  OrdersList Component
+    √ should render loading spinner when data is loading (61 ms)
+    √ should render "No Orders Found" when no orders (23 ms)
+    √ should render orders in a table when data is available (53 ms)
+    √ should render "No Orders Found" on API error (6 ms)
+    √ should render pagination info (13 ms)
+
+  console.log
+    electronics 1 1 false
+
+      at log (src/components/relatedProducts.jsx:24:13)
+
+  console.log
+    electronics 1 1 false
+
+      at log (src/components/relatedProducts.jsx:24:13)
+
+  console.log
+    electronics 1 1 false
+
+      at log (src/components/relatedProducts.jsx:24:13)
+
+PASS src/__tests__/SignUp.test.jsx (11.167 s)
+  SignUp Component
+    √ should render the sign up form (191 ms)
+    √ should have a link to login page (29 ms)
+    √ should show loading state when auth is loading (8 ms)
+    √ should render the brand name Luggie (14 ms)
+
+PASS src/__tests__/Navbar.test.jsx (11.173 s)
+  Navbar Component
+    √ should render the brand name Luggie (84 ms)
+    √ should render navigation buttons (89 ms)
+    √ should navigate to cart when cart button is clicked (52 ms)
+    √ should navigate to search when search button is clicked (28 ms)
+    √ should navigate to orders when orders button is clicked (27 ms)
+    √ should navigate to profile when profile button is clicked (25 ms)
+    √ should navigate to dashboard when brand is clicked (31 ms)
+
+  console.log
+    electronics 1 1 false
+
+      at log (src/components/relatedProducts.jsx:24:13)
+
+  console.log
+    electronics 1 1 false
+
+      at log (src/components/relatedProducts.jsx:24:13)
+
+  console.log
+    electronics 1 1 false
+
+      at log (src/components/relatedProducts.jsx:24:13)
+
+  console.log
+    [
+      {
+        id: 2,
+        name: 'Bluetooth Speaker',
+        price: 39.99,
+        subtitle: 'Portable',
+        image: null
+      }
+    ]
+
+      at log (src/components/relatedProducts.jsx:64:13)
+
+  console.log
+    1
+
+      at log (src/Cart.jsx:204:25)
+          at Array.map (<anonymous>)
+
+  console.log
+    2
+
+      at log (src/Cart.jsx:204:25)
+          at Array.map (<anonymous>)
+
+PASS src/__tests__/AdminDashboard.test.jsx (11.359 s)
+  AdminDashboard Component
+    √ should render the admin overview heading (100 ms)
+    √ should render stat cards with correct labels (26 ms)
+    √ should display stat values when queries succeed (26 ms)
+    √ should render the sidebar navigation (30 ms)
+    √ should render Sales Performance section (17 ms)
+    √ should render Inventory Status section (16 ms)
+    √ should render the welcome back message (18 ms)
+
+  console.log
+    1
+
+      at log (src/Cart.jsx:204:25)
+          at Array.map (<anonymous>)
+
+FAIL src/__tests__/ProductDetails.test.jsx (11.365 s)
+  ProductDetails Component
+    × should render loading spinner when product is loading (81 ms)
+    × should render product details when data is available (301 ms)
+    × should show product category in the breadcrumb (33 ms)
+    × should render "Add to Cart" and "Buy It Now" buttons (30 ms)
+    √ should call add to cart mutation when button is clicked (108 ms)
+    × should render customer reviews section (27 ms)
+    × should show "Complete the Look" section with related products (27 ms)
+
+  ● ProductDetails Component › should render loading spinner when product is loading
+
+    TestingLibraryElementError: Unable to find an element with the text: /Loading/i. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-center items-center min-h-[408px]"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"flex items-center justify-center"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"w-10 h-10 border-4 border-gray-200 border-t-blue-500 rounded-full animate-spin"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</body>[39m
+
+    [0m [90m 55 |[39m     render([33m<[39m[33mProductDetails[39m [33m/[39m[33m>[39m)[33m;[39m
+     [90m 56 |[39m
+    [31m[1m>[22m[39m[90m 57 |[39m     expect(screen[33m.[39mgetByText([35m/Loading/i[39m))[33m.[39mtoBeInTheDocument()[33m;[39m
+     [90m    |[39m                   [31m[1m^[22m[39m
+     [90m 58 |[39m   })[33m;[39m
+     [90m 59 |[39m
+     [90m 60 |[39m   it([32m'should render product details when data is available'[39m[33m,[39m () [33m=>[39m {[0m
+
+      at Object.getElementError (node_modules/@testing-library/dom/dist/config.js:37:19)
+      at node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+      at node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+      at node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+      at Object.getByText (src/__tests__/ProductDetails.test.jsx:57:19)
+
+  ● ProductDetails Component › should render product details when data is available
+
+    TestingLibraryElementError: Found multiple elements with the text: Wireless Headphones
+
+    Here are the matching elements:
+
+    Ignored nodes: comments, script, style
+    [36m<span[39m
+      [33mclass[39m=[32m"text-on-surface font-bold"[39m
+    [36m>[39m
+      [0mWireless Headphones[0m
+    [36m</span>[39m
+
+    Ignored nodes: comments, script, style
+    [36m<h1[39m
+      [33mclass[39m=[32m"font-display-lg text-display-lg text-on-surface leading-tight"[39m
+    [36m>[39m
+      [0mWireless Headphones[0m
+    [36m</h1>[39m
+
+    (If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+    Ignored nodes: comments, script, style
+    [36m<body>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"bg-surface text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container"[39m
+        [36m>[39m
+          [36m<header[39m
+            [33mclass[39m=[32m"w-full sticky top-0 z-50 bg-surface shadow-[0px_10px_30px_rgba(0,0,0,0.08)]"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg font-black text-primary hover:-translate-y-0.5 transition-transform duration-200 cursor-pointer"[39m
+              [36m>[39m
+                [0mLuggie[0m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"flex items-center space-x-4"[39m
+              [36m>[39m
+                [36m<button[39m
+                  [33mclass[39m=[32m"text-secondary hover:text-primary transition-colors duration-200 hover:-translate-y-0.5 transform"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"material-symbols-outlined"[39m
+                  [36m>[39m
+                    [0msearch[0m
+                  [36m</span>[39m
+                [36m</button>[39m
+                [36m<button[39m
+                  [33mclass[39m=[32m"text-secondary hover:text-primary transition-colors duration-200 hover:-translate-y-0.5 transform"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"material-symbols-outlined"[39m
+                  [36m>[39m
+                    [0mreceipt_long[0m
+                  [36m</span>[39m
+                [36m</button>[39m
+                [36m<button[39m
+                  [33mclass[39m=[32m"text-secondary hover:text-primary transition-colors duration-200 hover:-translate-y-0.5 transform"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"material-symbols-outlined"[39m
+                  [36m>[39m
+                    [0mperson[0m
+                  [36m</span>[39m
+                [36m</button>[39m
+                [36m<button[39m
+                  [33mclass[39m=[32m"bg-primary-container text-on-primary-container px-4 py-2 rounded-lg font-label-sm text-label-sm font-semibold flex items-center hover:-translate-y-0.5 transition-transform duration-200 shadow-[0px_4px_20px_rgba(0,0,0,0.05)]"[39m
+                [36m>[39m
+                  [36m<span[39m
+                    [33mclass[39m=[32m"material-symbols-outlined mr-2"[39m
+                  [36m>[39m
+                    [0mshopping_cart[0m
+                  [36m</span>[39m
+                  [0mCart[0m
+                [36m</button>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+          [36m</header>[39m
+          [36m<main[39m
+            [33mclass[39m=[32m"max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12"[39m
+          [36m>[39m
+            [36m<nav[39m
+              [33mclass[39m=[32m"flex items-center gap-2 mb-8 text-secondary font-label-sm text-label-sm"[39m
+            [36m>[39m
+              [36m<a[39m
+                [33mclass[39m=[32m"hover:text-primary capitalize"[39m
+                [33mhref[39m=[32m"#"[39m
+              [36m>[39m
+                [0melectronics[0m
+              [36m</a>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"material-symbols-outlined text-[16px]"[39m
+              [36m>[39m
+                [0mchevron_right[0m
+              [36m</span>[39m
+              [36m<span[39m
+                [33mclass[39m=[32m"text-on-surface font-bold"[39m
+              [36m>[39m
+                [0mWireless Headphones[0m
+              [36m</span>[39m
+            [36m</nav>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"grid grid-cols-1 lg:grid-cols-12 gap-gutter"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"lg:col-span-7 grid grid-cols-6 gap-4 h-fit"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"col-span-6 md:col-span-5 aspect-[4/5] bg-surface-container rounded-xl overflow-hidden shadow-[0px_4px_20px_rgba(0,0,0,0.05)] hover:-translate-y-1 transition-transform duration-300"[39m
+                [36m>[39m
+                  [36m<img[39m
+                    [33malt[39m=[32m"Wireless Headphones"[39m
+                    [33mclass[39m=[32m"w-full h-full object-cover"[39m
+                    [33msrc[39m=[32m"http://localhost:3000/uploads/headphones.jpg"[39m
+                  [36m/>[39m
+                [36m</div>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"col-span-6 md:col-span-1 flex md:flex-col gap-4"[39m
+                [36m>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"flex-1 aspect-square bg-blue-100/90 rounded-lg overflow-hidden shadow-sm"[39m
+                  [36m/>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"flex-1 aspect-square bg-blue-100/90 rounded-lg overflow-hidden shadow-sm"[39m
+                  [36m/>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"flex-1 aspect-square bg-blue-100/90 rounded-lg overflow-hidden shadow-sm"[39m
+                  [36m/>[39m
+                [36m</div>[39m
+              [36m</div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"lg:col-span-5 space-y-8"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33mclass[39m=[32m"space-y-4"[39m
+                [36m>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"flex items-center gap-2"[39m
+                  [36m>[39m
+                    [36m<span[39m
+                      [33mclass[39m=[32m"bg-primary-fixed text-on-primary-fixed px-3 py-1 rounded-full font-label-sm text-label-sm"[39m
+                    [36m>[39m
+                      [0mNew Arrival[0m
+                    [36m</span>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"flex items-center gap-1"[39m
+                    [36m>[39m
+                      [36m<div[39m
+                        [33mclass[39m=[32m"flex"[39m
+                      [36m>[39m
+                        [36m<button[39m
+                          [33mclass[39m=[32m"cursor-default transition-transform"[39m
+                          [33mdisabled[39m=[32m""[39m
+                          [33mtype[39m=[32m"button"[39m
+                        [36m>[39m
+                          [36m<span[39m
+                            [33mclass[39m=[32m"material-symbols-outlined text-[18px] [font-variation-settings:'FILL'_1] text-primary"[39m
+                          [36m>[39m
+                            [0mstar[0m
+                          [36m</span>[39m
+                        [36m</button>[39m
+                        [36m<button[39m
+                          [33mclass[39m=[32m"cursor-default transition-transform"[39m
+                          [33mdisabled[39m=[32m""[39m
+                          [3...
+
+    [0m [90m 93 |[39m     render([33m<[39m[33mProductDetails[39m [33m/[39m[33m>[39m)[33m;[39m
+     [90m 94 |[39m
+    [31m[1m>[22m[39m[90m 95 |[39m     expect(screen[33m.[39mgetByText([32m'Wireless Headphones'[39m))[33m.[39mtoBeInTheDocument()[33m;[39m
+     [90m    |[39m                   [31m[1m^[22m[39m
+     [90m 96 |[39m     expect(screen[33m.[39mgetByText([32m'$29.99'[39m))[33m.[39mtoBeInTheDocument()[33m;[39m
+     [90m 97 |[39m     expect(screen[33m.[39mgetByText([35m/Premium wireless headphones/i[39m))[33m.[39mtoBeInTheDocument()[33m;[39m
+     [90m 98 |[39m   })[33m;[39m[0m
+
+      at Object.getElementError (node_modules/@testing-library/dom/dist/config.js:37:19)
+      at getElementError (node_modules/@testing-library/dom/dist/query-helpers.js:20:35)
+      at getMultipleElementsFoundError (node_modules/@testing-library/dom/dist/query-helpers.js:23:10)
+      at node_modules/@testing-library/dom/dist/query-helpers.js:55:13
+      at node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+      at Object.getByText (src/__tests__/ProductDetails.test.jsx:95:19)
+
+  ● ProductDetails Component › should show product category in the breadcrumb
+
+    TypeError: expect(...).toBeInTheDocument is not a function
+
+    [0m [90m 127 |[39m     render([33m<[39m[33mProductDetails[39m [33m/[39m[33m>[39m)[33m;[39m
+     [90m 128 |[39m
+    [31m[1m>[22m[39m[90m 129 |[39m     expect(screen[33m.[39mgetByText([32m'electronics'[39m))[33m.[39mtoBeInTheDocument()[33m;[39m
+     [90m     |[39m                                             [31m[1m^[22m[39m
+     [90m 130 |[39m     expect(screen[33m.[39mgetByText([32m'Wireless Headphones'[39m))[33m.[39mtoBeInTheDocument()[33m;[39m
+     [90m 131 |[39m   })[33m;[39m
+     [90m 132 |[39m[0m
+
+      at Object.toBeInTheDocument (src/__tests__/ProductDetails.test.jsx:129:45)
+
+  ● ProductDetails Component › should render "Add to Cart" and "Buy It Now" buttons
+
+    TypeError: expect(...).toBeInTheDocument is not a function
+
+    [0m [90m 160 |[39m     render([33m<[39m[33mProductDetails[39m [33m/[39m[33m>[39m)[33m;[39m
+     [90m 161 |[39m
+    [31m[1m>[22m[39m[90m 162 |[39m     expect(screen[33m.[39mgetByText([35m/Add to Cart/i[39m))[33m.[39mtoBeInTheDocument()[33m;[39m
+     [90m     |[39m                                              [31m[1m^[22m[39m
+     [90m 163 |[39m     expect(screen[33m.[39mgetByText([35m/Buy It Now/i[39m))[33m.[39mtoBeInTheDocument()[33m;[39m
+     [90m 164 |[39m   })[33m;[39m
+     [90m 165 |[39m[0m
+
+      at Object.toBeInTheDocument (src/__tests__/ProductDetails.test.jsx:162:46)
+
+  ● ProductDetails Component › should render customer reviews section
+
+    TypeError: expect(...).toBeInTheDocument is not a function
+
+    [0m [90m 240 |[39m     render([33m<[39m[33mProductDetails[39m [33m/[39m[33m>[39m)[33m;[39m
+     [90m 241 |[39m
+    [31m[1m>[22m[39m[90m 242 |[39m     expect(screen[33m.[39mgetByText([35m/Customer Reviews/i[39m))[33m.[39mtoBeInTheDocument()[33m;[39m
+     [90m     |[39m                                                   [31m[1m^[22m[39m
+     [90m 243 |[39m     expect(screen[33m.[39mgetByText([32m'Excellent!'[39m))[33m.[39mtoBeInTheDocument()[33m;[39m
+     [90m 244 |[39m     expect(screen[33m.[39mgetByText([32m'Very good'[39m))[33m.[39mtoBeInTheDocument()[33m;[39m
+     [90m 245 |[39m     expect(screen[33m.[39mgetByText([32m'User1'[39m))[33m.[39mtoBeInTheDocument()[33m;[39m[0m
+
+      at Object.toBeInTheDocument (src/__tests__/ProductDetails.test.jsx:242:51)
+
+  ● ProductDetails Component › should show "Complete the Look" section with related products
+
+    TypeError: expect(...).toBeInTheDocument is not a function
+
+    [0m [90m 284 |[39m     render([33m<[39m[33mProductDetails[39m [33m/[39m[33m>[39m)[33m;[39m
+     [90m 285 |[39m
+    [31m[1m>[22m[39m[90m 286 |[39m     expect(screen[33m.[39mgetByText([35m/Complete the Look/i[39m))[33m.[39mtoBeInTheDocument()[33m;[39m
+     [90m     |[39m                                                    [31m[1m^[22m[39m
+     [90m 287 |[39m   })[33m;[39m
+     [90m 288 |[39m })[33m;[39m
+     [90m 289 |[39m[0m
+
+      at Object.toBeInTheDocument (src/__tests__/ProductDetails.test.jsx:286:52)
+
+  console.log
+    1
+
+      at log (src/Cart.jsx:204:25)
+          at Array.map (<anonymous>)
+
+PASS src/__tests__/Login.test.jsx (11.455 s)
+  Login Component
+    √ should render the login form (175 ms)
+    √ should have a link to sign up page (21 ms)
+    √ should call login function when form is submitted (257 ms)
+    √ should show loading state when auth is loading (2 ms)
+    √ should navigate to dashboard if user is already logged in (7 ms)
+    √ should render the brand name Luggie (9 ms)
+
+  console.log
+    undefined
+
+      at log (src/components/cartCheckoutBtn.jsx:7:17)
+
+  console.log
+    1
+
+      at log (src/Cart.jsx:204:25)
+          at Array.map (<anonymous>)
+
+PASS src/__tests__/Cart.test.jsx (11.566 s)
+  Cart Component
+    √ should render loading spinner when cart data is loading (66 ms)
+    √ should render empty cart message when no items (20 ms)
+    √ should render cart items with prices (112 ms)
+    √ should call addQuantity mutation when + button is clicked (93 ms)
+    √ should call deleteItem mutation when remove button is clicked (106 ms)
+    √ should display order summary with correct totals (20 ms)
+
+Test Suites: 2 failed, 6 passed, 8 total
+Tests:       6 failed, 36 passed, 42 total
+Snapshots:   0 total
+Time:        18.469 s
+Ran all test suites.
