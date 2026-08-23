@@ -6,7 +6,7 @@ import api from './Axios'
 import axios from 'axios'
 import Categories from './components/Categories';
 import Footer from './components/Footer';
-import Sidebar from './components/SideBar';
+import Sidebar from './components/Sidebar';
 
 async function fetchProductsNum() {
     try {

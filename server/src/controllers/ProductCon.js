@@ -11,15 +11,17 @@ const prisma = new PrismaClient({
 
 export async function getProducts(req, res) {
     try {
-        let { categories, searchTerm, sortBy, sortOrder, page, limit } = req.query;
+        let { categories, searchTerm, sortBy, sortOrder, page, limit = 6 } = req.query;
 
         // Express query params can come in as undefined, string, or array.
         // Normalize categories into string[].
         let categoriesArr = [];
-        categoriesArr = categories
-            .split(',')
-            .map((item) => item.trim())
-            .filter(Boolean);
+        if (categories) {
+            categoriesArr = categories
+                .split(',')
+                .map((item) => item.trim())
+                .filter(Boolean);
+        }
 
         const normalizedSortOrder =
             sortOrder === 'desc' || sortOrder === 'DESC' ? 'desc' : 'asc';

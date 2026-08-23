@@ -1,14 +1,15 @@
 {
   "name": "server",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "server.js",
   "prisma": {
     "seed": "tsx prisma/seed.js"
   },
   "scripts": {
-    "seed": "tsx prisma/seed.js",
     "dev": "tsx watch src/server.js",
-    "test": "node node_modules/.bin/jest --no-cache --config jest.config.cjs"
+    "start": "node src/server.js",
+    "test": "node node_modules/.bin/jest --no-cache --config jest.config.cjs",
+    "seed": "tsx src/prisma/seed.js"
   },
   "type": "module",
   "keywords": [],

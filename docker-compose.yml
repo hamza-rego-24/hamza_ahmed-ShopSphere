@@ -1,67 +1,48 @@
-version: '3.8'
+version: "3.9"
 
 services:
-  # 1. Express Backend
-  backend:
-    build: ./server
-    ports:
-      - "3000:3000"
-    env_file:
-      - .env
-    volumes:
-      - ./server:/app
-      - /app/node_modules
-    depends_on:
-      - postgres
-      - mongo
-      - mailhog
 
-  # 2. React Frontend
   frontend:
     build: ./client
     ports:
-      - "5173:5173" # Change to 3000 if using standard Create React App
-    env_file:
-      - .env
-    volumes:
-      - ./client:/app
-      - /app/node_modules
+      - "5173:80"
     depends_on:
       - backend
 
-  # 3. PostgreSQL
-  postgres:
-    image: postgres:16-alpine
-    restart: always
-    environment:
-      POSTGRES_USER: pguser
-      POSTGRES_PASSWORD: pgpassword
-      POSTGRES_DB: mydb
+  backend:
+    build: ./server
+    env_file:
+      - .env
     ports:
-      - "5432:5432"
+      - "3000:3000"
+    depends_on:
+      - mongo
+      - postgres
+    command: sh -c "npx prisma migrate deploy && npx prisma db seed && npm run start"
     volumes:
-      - pgdata:/var/lib/postgresql/data
+      - uploads-data:/app/uploads
 
-  # 4. MongoDB
   mongo:
-    image: mongo:7-jammy
+    image: mongo:8
     restart: always
-    environment:
-      MONGO_INITDB_ROOT_USERNAME: mongouser
-      MONGO_INITDB_ROOT_PASSWORD: mongopassword
     ports:
       - "27017:27017"
     volumes:
-      - mongodata:/data/db
+      - mongo-data:/data/db
 
-  # 5. MailHog (Local Email Testing)
-  mailhog:
-    image: mailhog/mailhog
+  postgres:
+    image: postgres:17
     restart: always
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
     ports:
-      - "1025:1025" # SMTP server
-      - "8025:8025" # Web UI to check emails
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
 
 volumes:
-  pgdata:
-  mongodata:
+  mongo-data:
+  postgres-data:
+  uploads-data:

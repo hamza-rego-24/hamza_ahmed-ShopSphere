@@ -28,3 +28,5 @@ TODO.md
 ./client/*.sln
 ./client/*.sw?
 ./client/node_modules
+
+node_modules
